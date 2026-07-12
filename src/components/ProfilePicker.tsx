@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Profile } from '../state/progress'
 import { createProfile } from '../state/progress'
+import { Logo } from './Logo'
 
 const AVATARS = ['🦁', '🐼', '🦄', '🐸', '🐱', '🦊', '🐰', '🐧', '🦖', '🐙', '🦋', '🐶']
 
@@ -24,7 +25,7 @@ export function ProfilePicker({ profiles, onPick, onCreate }: Props) {
   return (
     <div className="screen center-screen">
       <div className="logo-block">
-        <div className="logo-emoji">🎹</div>
+        <Logo size={104} />
         <h1 className="app-title">PianoTutor</h1>
         <p className="muted">Learn piano. Free forever. 💛</p>
       </div>
