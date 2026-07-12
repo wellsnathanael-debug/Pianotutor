@@ -1,0 +1,16 @@
+{
+  "name": "PianoTutor",
+  "short_name": "PianoTutor",
+  "description": "Learn piano, free forever.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1a1440",
+  "theme_color": "#4f3ff0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
